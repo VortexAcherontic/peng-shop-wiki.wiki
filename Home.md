@@ -1,1 +1,1 @@
-Welcome to the peng-shop-wiki wiki!
+Welcome to the Peng!Shop wiki!
