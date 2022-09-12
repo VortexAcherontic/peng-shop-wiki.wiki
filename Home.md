@@ -9,7 +9,7 @@ Here are a few examples regarding the package managing situation:
 ## Gnome-Software
 Looks nice and I like it a lot but I don't like it's Windows like update screen during reboot.  
 Also you can not install libraries as easy as you can do with desktop applications.  
-Like installing a dedicated version of python3 because it is simply not exposed in the UI.  
+Like installing a dedicated version of python3 because it is simply not exposed in the UI or any version of openjdk for example.  
 
 Furthermore I am unhappy with the amount of settings it allows the user to tweak.  
 Like how to deal with the solver of your native package manager.  
@@ -71,6 +71,7 @@ Yes it is also planed to integrated AppImage Hub.
 
 ### Summary:
 The interface communicates with the backend and the backend with the respective package manager implementation.  
+To over come the missing packages eg openjdk, python3.xx in the software catalogue of other apps there will be two categories of apps: Libraries and Desktop applications.  
 
 Yes this is a very ambitious project I know.  
 But maybe I also come to the conclusion in the course of this project that it might be better practice to improve the exiting solutions.
