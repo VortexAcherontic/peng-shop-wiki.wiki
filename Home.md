@@ -72,4 +72,5 @@ Yes it is also planed to integrated AppImage Hub.
 ### Summary:
 The interface communicates with the backend and the backend with the respective package manager implementation.  
 
-Yes this is a very ambitious project I know. ^^"
+Yes this is a very ambitious project I know.  
+But maybe I also come to the conclusion in the course of this project that it might be better practice to improve the exiting solutions.
