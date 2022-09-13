@@ -30,10 +30,6 @@ But it is not very eye-canny and has no support for flatpak, snapcraft or AppIma
 Not very eye canny.  
 AUR support is a bit wonky.
 
-## Packagekit
-Which is what Gnome-Software and Discover are based on.  
-This one has very varying feature support for native package manager, see solver issue above.  
-
 Peng!Shop will not be based on Packagekit (maybe an optional backend in the future if there might be any demand for it) as by this I would run into the very same issues I'd like to escape with this project.
 
 ## Zypp-GUI
