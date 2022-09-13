@@ -74,4 +74,4 @@ The interface communicates with the backend and the backend with the respective 
 To over come the missing packages eg openjdk, python3.xx in the software catalogue of other apps there will be two categories of apps: Libraries and Desktop applications.  
 
 Yes this is a very ambitious project I know.  
-But maybe I also come to the conclusion in the course of this project that it might be better practice to improve the exiting solutions.
+But maybe I also come to the conclusion in the course of this project that it might be better practice to improve the existing solutions.
